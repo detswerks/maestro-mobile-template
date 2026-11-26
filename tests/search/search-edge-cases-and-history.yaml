@@ -30,8 +30,8 @@ commandTimeout: 10000
     id: ${output.searchScreen.inputFragmentSearchResults}
 - tapOn:
     text: ${output.searchData.expectedArticleRegex}
-    below:
-      id: ${output.searchScreen.inputSearchToolbar}
+    childOf:
+      id: ${output.searchScreen.inputFragmentSearchResults}
 - assertVisible:
     id: ${output.articleDetailScreen.pageSave}
 

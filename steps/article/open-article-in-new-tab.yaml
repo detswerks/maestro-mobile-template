@@ -23,8 +23,8 @@ appId: ${APP_ID}
     id: ${output.searchScreen.inputFragmentSearchResults}
 - tapOn:
     text: ${articleTitleRegex}
-    below:
-      id: ${output.searchScreen.inputSearchToolbar}
+    childOf:
+      id: ${output.searchScreen.inputFragmentSearchResults}
 
 # Verify arrived on Article Detail in new tab
 - assertVisible:

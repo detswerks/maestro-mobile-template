@@ -32,13 +32,13 @@ appId: ${APP_ID}
 - inputText: ${query}
 - hideKeyboard
 
-# Wait for Search Results and Open Target Article (below search toolbar so it never matches search_src_text)
+# Wait for Search Results and Open Target Article (scoped inside results container so it never matches search_src_text)
 - assertVisible:
     id: ${output.searchScreen.inputFragmentSearchResults}
 - tapOn:
     text: ${articleTitleRegex}
-    below:
-      id: ${output.searchScreen.inputSearchToolbar}
+    childOf:
+      id: ${output.searchScreen.inputFragmentSearchResults}
 
 # Anchor verification: Confirm arrival on Article Detail screen
 - assertVisible:
